@@ -7,4 +7,4 @@ WheelSimAnalyser is a MATLAB-based tool designed to process and analyze the Whee
 
 # Usage Instructions 
 
-1- Download the WheelSimPhysio-2023 dataset (it can be found at https://doi.org/10.1016/j.dib.2024.110535 or at Mendeley Dataset repository https://data.mendeley.com/datasets/z6dfjh596r/2) 
+1- Download the WheelSimPhysio-2023 dataset (the Dataset information can be found at https://doi.org/10.1016/j.dib.2024.110535 or at Mendeley Dataset repository https://data.mendeley.com/datasets/z6dfjh596r/2) 
