@@ -18,6 +18,6 @@ The **WheelSimPhysio-2023** project is a comprehensive dataset and analysis tool
    Access the **WheelSimPhysio-2023** dataset from the official repository: [DOI link](https://doi.org/10.1016/j.dib.2024.110535) or [Mendeley Dataset](https://data.mendeley.com/datasets/z6dfjh596r/2).
 
 2. **Use the Analysis Tool**  
-   Clone or download the **WheelSimAnalyser** tool from the GitHub repository. Follow the instructions provided on the [WheelSimAnalyser Tool page](https://your-link-here) to set up and run the analysis.
+   Clone or download the **WheelSimAnalyser** tool from the GitHub repository. Follow the instructions provided on the [WheelSimAnalyser Tool page](https://github.com/deborasal/WheelSimPhysio-2023/wiki/WheelSimAnalyser) to set up and run the analysis.
 
 ---
