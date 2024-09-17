@@ -138,7 +138,7 @@ Below is an overview of the main components of the **WheelSimAnalyser** data pip
 
 | **Data Type** | **Classification** | **Metrics** | **Description** |
 |---------------|---------------------|-------------|------------------|
-| **Participant General Information** | Participant | A unique identifier for each participant in the study |
+| **Demographics** |Participant General Information** | Participant | A unique identifier for each participant in the study |
 | | Experiment | The specific session ID the participant took part in |
 | | metrics_type | Denotes the type of metrics being collected (baseline, test, or difference (test-baseline)) |
 | | gender | The gender of the participant |
