@@ -1,6 +1,6 @@
 # Introduction
 
-We present WheelSimPhysio-2023, the Wheelchair Training Simulator with integrated physiological response data. This repository contains the files of the current version of WheelSimPhysio-2023, the dataset in raw and post-processed format. 
+WheelSimPhysio-2023 provides a comprehensive multimodal dataset from a wheelchair training simulator, integrated with physiological response data. This repository includes both raw and post-processed datasets from experiments conducted with 58 participants. These experiments focus on exploring human performance, physiological engagement, and subjective user experience in a simulated wheelchair environment.
 
 #  Abstract
 The WheelSimPhysio-2023 is a multimodal dataset with metadata from a study conducted with 24 participants (non-Wheelchair users). More The dataset includes physiological data - Heart Rate Variability (HRV), Electrodermal Activity (EDA), Acceleration (ACC), Skin Temperature, Heart Rate (HR), and Blood Volume Pulse (BVP) - collected during both experiments. Additionally, for the standard display condition, more detailed data comprising Electroencephalography (EEG) and eye-tracking metrics were recorded to provide insights into cognitive load and visual attention patterns.
@@ -11,6 +11,12 @@ This dataset is valuable for researchers and practitioners in the fields of assi
 
 # Overview
 
-The full description can be found at https://doi.org/10.1016/j.dib.2024.110535
+For a comprehensive dataset description, please refer to the full publication:
+
+- D. P. Salgado, S. Fallon, Y. Qiao, and E. L. M. Naves, “WheelSimPhysio-2023 dataset: Physiological and questionnaire-based dataset of immersive multisensory wheelchair simulator from 58 participants,” *Data Brief*, vol. 54, p. 110535, Jun. 2024. DOI: [10.1016/J.DIB.2024.110535](https://doi.org/10.1016/J.DIB.2024.110535)
+
+To Download the dataset:
+- D. Pereira Salgado, S. Fallon, Y. Qiao, and E. Naves, “WheelSimPhysio-2023,” vol. 2, 2024. DOI: [10.17632/Z6DFJH596R.2](https://doi.org/10.17632/Z6DFJH596R.2)
+
 
 
