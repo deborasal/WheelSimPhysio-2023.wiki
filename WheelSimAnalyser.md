@@ -190,6 +190,7 @@ Below is an overview of the main components of the **WheelSimAnalyser** data pip
 # WheelSimAnalyser Demo:
 
 Example of how to run the tool:
-[![WheelSimAnalyser Tool Demo](https://youtu.be/C3sCyQ9jhRY)](https://youtu.be/C3sCyQ9jhRY)
+[![WheelSimAnalyser Demo](https://img.youtube.com/vi/C3sCyQ9jhRY/hqdefault.jpg)](https://www.youtube.com/watch?v=C3sCyQ9jhRY)
+
 
 
