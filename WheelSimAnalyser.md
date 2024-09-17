@@ -186,9 +186,10 @@ Below is an overview of the main components of the **WheelSimAnalyser** data pip
     - **license.txt**: License information for the violin plot package.
 
 ---
-<!--
-### Example of Output Data Visualisation:
-*Insert images here representing sample visualizations such as time series plots, bar charts of performance metrics, or statistical summaries.*
--->
+
+# WheelSimAnalyser Demo:
+
+Example of how to run the tool:
+[![WheelSimAnalyser Tool Demo](https://youtu.be/C3sCyQ9jhRY)](https://youtu.be/C3sCyQ9jhRY)
 
 
