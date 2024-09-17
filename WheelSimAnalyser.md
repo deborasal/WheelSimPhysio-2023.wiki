@@ -69,7 +69,7 @@ WheelSimPhysio-2023/  -->Git repository root folder
     ├── experiment-2-vr/
     │   ├── vr-high-jerk/
     │   └── vr-low-jerk/
-    └── processed-tables/ 
+    └── processed-tables/ ---> Output Files after running the wheelSimAnalyser code
         ├── Descriptive_Plots_insight-type.png
         ├── Emotional_Metrics_comprehensive_plots.png
         ├── Other_Metrics_comprehensive_plots.png
@@ -87,19 +87,56 @@ WheelSimPhysio-2023/  -->Git repository root folder
         ├── experiment-type_subject-id_system_data.mat
 ```
 
-- **data/raw**: Contains the original physiological, questionnaire, and simulator data from the WheelSimPhysio-2023 dataset.
-- **data/processed**: Holds the post-processed data files (e.g., physiological features, simulator performance).
-- **scripts**: Includes MATLAB scripts for each step: preprocessing, feature extraction, visualization, and the main WheelSimAnalyser file.
+# Folder Tree and File Descriptions
 
-# Output Files
+Below is an overview of the main components of the **WheelSimAnalyser** data pipeline, as well as the input and output files used in the analysis:
 
-The **WheelSimAnalyser** tool generates several output files after running the analysis. Below is a brief description of the output files and their formats:
 
-- **physiological_features.csv**: Contains extracted physiological features (e.g., HRV metrics, EDA metrics).
-- **simulator_performance.csv**: Includes metrics related to the wheelchair simulator performance (e.g., completion time, collision count).
+### Folder/File Descriptions
 
-### Example of Output Data Visualization:
-*Insert images here representing sample visualizations such as time series plots, bar charts of performance metrics, or statistical summaries.*
+- **Git Repository Root Folder**
+    - **WheelSimPhysio-2023/**: Contains all the files and subdirectories associated with the dataset and code.
+    - **README.md**: Provides metadata, analysis details, and usage instructions.
+
+- **Software Root Folder**
+    - **code/**: Contains the core MATLAB functions used in the analysis pipeline.
+    
+    Key scripts include:
+    - **extractEDAFeatures.m**: Extracts features from Electrodermal Activity (EDA) data.
+    - **extractSCRmetrics.m**: Computes Skin Conductance Response (SCR) metrics.
+    - **extractingIBIFeatures.m**: Extracts features from Inter-beat Interval (IBI) data.
+    - **filteringTable.m**: Preprocessing and cleaning function for the dataset.
+    - **readingBVP.m, readingEDA.m, readingHR.m, readingIBI.m, readingTags.m**: Functions to read specific physiological and system data from the dataset.
+    - **wheelSimAnalyser.m**: The primary script that runs the overall analysis workflow.
+
+- **Input Files**
+    - **dataset/**: Contains the WheelSimPhysio-2023 participant data and experimental data. It includes folders for each experimental condition:
+        - **experiment-1-monitor/**: Data from the standard display condition.
+        - **experiment-2-vr/**: Data from the VR condition, subdivided into:
+            - **vr-high-jerk/**: Data for high-jerk VR experiments.
+            - **vr-low-jerk/**: Data for low-jerk VR experiments.
+        - **Files starting with `participant_*`**: These files contain participant-specific data such as physiological signals and system data.
+
+- **Output Files**
+    - **processed-tables/**: Contains processed analysis results and summary files, including:
+        - **allData.xlsx**: A combined dataset in Excel format.
+        - **allData.mat**: Combined data in MATLAB format.
+        - **allPhysiologicalFeatures.mat**: All extracted physiological features.
+        - **allPhysiologicalFeatures_Baseline.mat**: Baseline physiological features.
+        - **allPhysiologicalFeatures_Test.mat**: Physiological features during test conditions.
+        - **allQuestionnaire_data.mat**: Post-experiment questionnaire data.
+        - **allSystemData.mat**: System performance data from the simulator.
+        - **descriptiveStats.xlsx**: Descriptive statistics summary in Excel format.
+        - **Files starting with `descriptive_plots_*.png`**: Descriptive image plots for each experiment group.
+        - **Emotional_Metrics_comprehensive_plots.png**: Comprehensive plots for emotional metrics.
+        - **Other_Metrics_comprehensive_plots.png**: Comprehensive plots for other metrics (e.g., arousal, dominance).
+        - **Performance_Metrics_comprehensive_plots.png**: Comprehensive plots for performance metrics (e.g., collisions, completion time).
+        - **Files named `experiment-type_subject-id_*`**: Files containing physiological, questionnaire, and system data segmented by experiment type and participant ID.
+
+- **Visualization Tool**
+    - **violin/**: Folder containing third-party code for generating violin plots, which are used to visualize feature distributions.
+    - **violin.m**: The MATLAB function for generating violin plots.
+    - **license.txt**: License information for the violin plot package.
 
 ---
 
