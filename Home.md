@@ -9,8 +9,8 @@ The **WheelSimPhysio-2023** project is a comprehensive dataset and analysis tool
 
 ## Key Pages
 
-- [**WheelSimPhysio-2023 Dataset**](https://your-link-here): Learn more about the dataset, its structure, and how it can be used for research.
-- [**WheelSimAnalyser Tool**](https://your-link-here): Detailed information on the MATLAB analysis pipeline and how to use it with the dataset.
+- [**WheelSimPhysio-2023 Dataset**](https://github.com/deborasal/WheelSimPhysio-2023/wiki/WheelSimPhysio%E2%80%902023): Learn more about the dataset, its structure, and how it can be used for research.
+- [**WheelSimAnalyser Tool**](https://github.com/deborasal/WheelSimPhysio-2023/wiki/WheelSimAnalyser): Detailed information on the MATLAB analysis pipeline and how to use it with the dataset.
 
 ## How to Get Started
 
